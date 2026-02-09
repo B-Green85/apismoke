@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apismoke"
+version = "0.1.0"
+description = "Fast API smoke-check CLI with CI-friendly exit codes"
+license = "MIT"
+requires-python = ">=3.10"
+
+[project.scripts]
+apismoke = "apismoke.cli:cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]
